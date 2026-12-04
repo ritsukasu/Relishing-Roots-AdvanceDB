@@ -1,6 +1,6 @@
 # Relishing Roots
 
-A recipe site for family dishes and stories. Easily browse and search recipes with filters, view full recipe pages with the story, ingredients and steps, save your favorites and add your own recipes.
+A recipe site for family dishes and stories. Easily browse and search recipes with filters, view full recipe pages with the story, ingredients and steps, save your favorites and add your own recipes. Good food
 
 This is a frontend-only project. (see [Limitations](#limitations)).
 
